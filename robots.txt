@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Añadir Sitemap cuando el dominio definitivo esté publicado:
+# Sitemap: https://tu-dominio.es/sitemap.xml

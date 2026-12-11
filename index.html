@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criado Barber Studio — Barbería en Laguna de Duero, Valladolid</title>
+  <meta name="description"
+    content="Criado Barber Studio, barbería en Avenida del Estadio, 17, Laguna de Duero (Valladolid). Cortes actuales, degradados y cuidado de barba por Adrián Criado. Consulta tarifas, horarios y pide tu cita.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#111214">
+
+  <!-- Icono del navegador usando el logotipo oficial original -->
+  <link rel="icon" type="image/jpeg" href="assets/images/logotipoCriado.jpeg">
+  <link rel="apple-touch-icon" href="assets/images/logotipoCriado.jpeg">
+
+  <!-- Open Graph (añadir canonical, og:url y og:image absoluta cuando se asigne el dominio definitivo) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Criado Barber Studio">
+  <meta property="og:title" content="Criado Barber Studio — Barbería en Laguna de Duero, Valladolid">
+  <meta property="og:description"
+    content="Barbería contemporánea en Avenida del Estadio, 17, Laguna de Duero (Valladolid). Cortes, degradados y cuidado de barba por Adrián Criado.">
+
+  <!-- Fuentes tipográficas: Cormorant Garamond (Display) + Plus Jakarta Sans (Cuerpo/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <!-- Estilos del proyecto -->
+  <link rel="stylesheet" href="css/tokens.css?v=20261211e">
+  <link rel="stylesheet" href="css/styles.css?v=20261211e">
+
+  <!-- Datos estructurados Schema.org (exclusivamente con datos reales confirmados) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BarberShop",
+      "name": "Criado Barber Studio",
+      "description": "Barbería contemporánea en Laguna de Duero (Valladolid) fundada por Adrián Criado. Cortes actuales, degradados y arreglo de barba.",
+      "founder": {
+        "@type": "Person",
+        "name": "Adrián Criado"
+      },
+      "telephone": "+34 652 017 721",
+      "priceRange": "€",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Avenida del Estadio, 17",
+        "postalCode": "47140",
+        "addressLocality": "Laguna de Duero",
+        "addressRegion": "Valladolid",
+        "addressCountry": "ES"
+      },
+      "sameAs": [
+        "https://www.instagram.com/criadobarber/",
+        "https://booksy.com/es-es/145037_criado-barber_barberia_47263_laguna-de-duero"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Monday",
+          "opens": "15:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "16:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "10:00",
+          "closes": "14:30"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de barbería",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Corte de pelo",
+              "description": "Corte de pelo."
+            },
+            "price": "14.50",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Corte a máquina",
+              "description": "Corte uniforme de toda la cabeza a una misma medida, sin degradado."
+            },
+            "price": "9.50",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Arreglo de barba",
+              "description": "Repaso y arreglo de barba sin afeitado."
+            },
+            "price": "8.00",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ritual de barba",
+              "description": "Servicio completo de barba con ritual y afeitado."
+            },
+            "price": "11.50",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pelo + barba",
+              "description": "Servicio combinado de pelo y barba."
+            },
+            "price": "20.00",
+            "priceCurrency": "EUR"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Padre + hijo",
+              "description": "Dos cortes de pelo, uno para el padre y otro para el hijo menor de 10 años."
+            },
+            "price": "25.00",
+            "priceCurrency": "EUR"
+          }
+        ]
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- ======================================================================
+       HEADER FIJO — Logotipo oficial + Wordmark legible
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-lockup" aria-label="Criado Barber Studio, ir al inicio">
+        <span class="brand-seal">
+          <img src="assets/images/logotipoCriado.jpeg" alt="" width="1024" height="1024" class="brand-seal__img"
+            decoding="async">
+        </span>
+        <span class="wordmark">
+          <span class="wordmark__main">Criado Barber</span>
+          <span class="wordmark__sub">Studio</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#estudio" class="desktop-nav__link">El Estudio</a>
+        <a href="#servicios" class="desktop-nav__link">Servicios</a>
+        <a href="#trabajos" class="desktop-nav__link">Trabajos</a>
+        <a href="#ubicacion" class="desktop-nav__link">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://booksy.com/es-es/145037_criado-barber_barberia_47263_laguna-de-duero" target="_blank"
+          rel="noopener noreferrer" class="btn btn--primary btn--compact header-cta--mobile"
+          aria-label="Pedir cita online">
+          Pedir cita
+        </a>
+
+        <a href="https://booksy.com/es-es/145037_criado-barber_barberia_47263_laguna-de-duero" target="_blank"
+          rel="noopener noreferrer" class="btn btn--primary btn--compact header-cta--desktop"
+          aria-label="Pedir cita online">
+          Pedir cita <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer"
+          aria-label="Abrir menú de navegación">
+          <span class="menu-toggle__line" aria-hidden="true"></span>
+          <span class="menu-toggle__line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       MENÚ DRAWER MÓVIL
+       ====================================================================== -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Menú de navegación">
+    <div class="mobile-drawer__top">
+      <span class="brand-lockup">
+        <span class="brand-seal">
+          <img src="assets/images/logotipoCriado.jpeg" alt="" width="1024" height="1024" class="brand-seal__img"
+            decoding="async">
+        </span>
+        <span class="wordmark">
+          <span class="wordmark__main">Criado Barber</span>
+          <span class="wordmark__sub">Studio</span>
+        </span>
+      </span>
+
+      <button type="button" class="menu-toggle" id="menu-close" aria-expanded="true"
+        aria-label="Cerrar menú de navegación">
+        <span class="menu-toggle__line" aria-hidden="true"></span>
+        <span class="menu-toggle__line" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
+      <a href="#estudio" class="mobile-drawer__link">
+        <span>El Estudio</span>
+        <span class="mobile-drawer__index">01</span>
+      </a>
+      <a href="#servicios" class="mobile-drawer__link">
+        <span>Servicios y Tarifas</span>
+        <span class="mobile-drawer__index">02</span>
+      </a>
+      <a href="#trabajos" class="mobile-drawer__link">
+        <span>Trabajos</span>
+        <span class="mobile-drawer__index">03</span>
+      </a>
+      <a href="#ubicacion" class="mobile-drawer__link">
+        <span>Ubicación y contacto</span>
+        <span class="mobile-drawer__index">04</span>
+      </a>
+    </nav>
+
+    <div class="mobile-drawer__footer">
+      <a href="https://booksy.com/es-es/145037_criado-barber_barberia_47263_laguna-de-duero" target="_blank"
+        rel="noopener noreferrer" class="btn btn--primary">
+        Solicita tu cita <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <p class="mobile-drawer__note">¿Prefieres reservar por voz? <a href="tel:+34652017721">Llamar por teléfono</a></p>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CONTENIDO PRINCIPAL
+       ====================================================================== -->
+  <main id="contenido-principal">
+    <!-- HERO EDITORIAL DIVIDIDO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow-row">
+            <span class="eyebrow">Criado Barber Studio</span>
+          </div>
+
+          <h1 class="display-title hero__title" id="hero-heading">
+            Corte, barba y <em>precisión</em> en cada detalle.
+          </h1>
+
+          <p class="lead-text hero__lead">
+            Barbería contemporánea en Laguna de Duero centrada en acabados limpios
+            y el cuidado masculino.
+          </p>
+
+          <div class="hero__actions">
+            <a href="https://booksy.com/es-es/145037_criado-barber_barberia_47263_laguna-de-duero" target="_blank"
+              rel="noopener noreferrer" class="btn btn--primary">
+              Solicita tu cita <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#servicios" class="btn btn--outline">
+              Ver servicios
+            </a>
+          </div>
+
+          <dl class="hero__meta">
+            <div>
+              <dt class="hero__meta-label">
+                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Ubicación
+              </dt>
+              <dd class="hero__meta-value">
+                Laguna de Duero, Valladolid
+                <span class="hero__meta-sub">Avenida del Estadio, 17</span>
+              </dd>
+            </div>
+            <div>
+              <dt class="hero__meta-label">
+                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <polyline points="12 7 12 12 15.5 14"></polyline>
+                </svg>
+                Horario
+              </dt>
+              <dd class="hero__meta-value">
+                Lunes a sábado
+                <span class="hero__meta-sub"><a href="#ubicacion" class="hero__meta-link">Consultar horarios</a></span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero__media">
+          <div class="hero__arch-wrap">
+            <div class="hero__frame">
+              <img src="assets/images/corte1.jpeg" alt="Acabado de corte y perfilado de barba en Criado Barber Studio"
+                width="853" height="1280" class="hero__img" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 — EL ESTUDIO -->
+    <section class="section section--stone" id="estudio" aria-labelledby="estudio-heading">
+      <div class="container studio__grid">
+        <figure class="studio__figure" data-reveal>
+          <div class="studio__frame">
+            <img src="assets/images/corte2.jpeg"
+              alt="Adrián Criado realizando un corte reflejado en el espejo en arco de Criado Barber Studio" width="853"
+              height="1280" class="studio__img" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="studio__caption">
+            <span>Criado Barber Studio · Laguna de Duero</span>
+          </figcaption>
+        </figure>
+
+        <div class="studio__body" data-reveal="delay-1">
+          <span class="eyebrow">01 — El estudio</span>
+          <h2 class="display-title section-title" id="estudio-heading">
+            Tradición de barbería, mirada <em>actual</em>.
+          </h2>
+
+          <p class="studio__intro">
+            En Laguna de Duero, Criado Barber Studio nace de la mano de Adrián Criado,
+            un joven barbero con raíces en la localidad que entiende la barbería desde el oficio y el detalle.
+          </p>
+
+          <p class="studio__note">
+            Su propuesta combina la esencia de la barbería tradicional con las técnicas y tendencias
+            actuales —degradados como fade, low fade, taper, crop o mullet, junto al diseño de barba
+            y los cortes infantiles—, adaptando cada trabajo al estilo de cada persona.
+          </p>
+
+          <ol class="studio__pillars" aria-label="Valores del estudio">
+            <li class="pillar-item">
+              <span class="pillar-item__num" aria-hidden="true">01</span>
+              <div>
+                <h3 class="pillar-item__title">Raíces en Laguna de Duero</h3>
+                <p class="pillar-item__desc">
+                  Un proyecto personal impulsado por Adrián Criado, concebido como un espacio cercano y propio en su localidad.
+                </p>
+              </div>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-item__num" aria-hidden="true">02</span>
+              <div>
+                <h3 class="pillar-item__title">Oficio clásico y técnica actual</h3>
+                <p class="pillar-item__desc">
+                  La base de la barbería de siempre unida a estilos contemporáneos, degradados precisos y cuidado de la barba.
+                </p>
+              </div>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-item__num" aria-hidden="true">03</span>
+              <div>
+                <h3 class="pillar-item__title">Atención al detalle</h3>
+                <p class="pillar-item__desc">
+                  Un servicio profesional y cercano donde cada corte se adapta a la personalidad y el estilo de cada cliente.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="container studio__statement-wrap">
+        <blockquote class="studio__statement" data-reveal>
+          <span class="studio__statement-rule" aria-hidden="true"></span>
+          <span class="studio__statement-lead">No es solo un corte.</span>
+          <p class="studio__statement-main">
+            Es tu imagen, tu actitud, <em>tu momento.</em>
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- 02 — SERVICIOS Y TARIFAS -->
+    <section class="section section--dark" id="servicios" aria-labelledby="servicios-heading">
+      <div class="container services__layout">
+        <div class="services__aside" data-reveal>
+          <span class="eyebrow">02 — Servicios y tarifas</span>
+          <h2 class="display-title section-title" id="servicios-heading">
+            Carta de <em>servicios</em>
+          </h2>
+
+          <p class="lead-text">
+            Servicios de corte, barba y combinados de Criado Barber Studio con tarifas claras.
+          </p>
+        </div>
+
+        <div class="services__menu" data-reveal="delay-1">
+          <!-- Grupo 1 -->
+          <div class="service-group">
+            <h3 class="service-group__heading">Cabello</h3>
+            <ul>
+              <li class="service-row">
+                <div class="service-row__info">
+                  <span class="service-row__name">Corte de pelo</span>
+                  <span class="service-row__detail">Corte de pelo.</span>
+                </div>
+                <span class="service-row__price">14,50 €</span>
+              </li>
+              <li class="service-row">
+                <div class="service-row__info">
+                  <span class="service-row__name">Corte a máquina</span>
+                  <span class="service-row__detail">Corte uniforme de toda la cabeza a una misma medida, sin degradado.</span>
+                </div>
+                <span class="service-row__price">9,50 €</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Grupo 2 -->
+          <div class="service-group">
+            <h3 class="service-group__heading">Barba</h3>
+            <ul>
+              <li class="service-row">
+                <div class="service-row__info">
+                  <span class="service-row__name">Arreglo de barba</span>
+                  <span class="service-row__detail">Repaso y arreglo de barba sin afeitado.</span>
+                </div>
+                <span class="service-row__price">8 €</span>
+              </li>
+              <li class="service-row">
+                <div class="service-row__info">
+                  <span class="service-row__name">Ritual de barba</span>
+                  <span class="service-row__detail">Servicio completo de barba con ritual y afeitado.</span>
+                </div>
+                <span class="service-row__price">11,50 €</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Grupo 3 -->
+          <div class="service-group">
+            <h3 class="service-group__heading">Combinados y promociones</h3>
+            <ul>
+              <li class="service-row">
+                <div class="service-row__info">
+                  <span class="service-row__name">Pelo + barba</span>
+                  <span class="service-row__detail">Servicio combinado de pelo y barba.</span>
+                </div>
+                <span class="service-row__price">20 €</span>
+              </li>
+              <li class="service-row">
+                <div class="service-row__info">
+                  <span class="service-row__name">Padre + hijo</span>
+                  <span class="service-row__detail">Dos cortes de pelo, uno para el padre y otro para el hijo menor de 10 años.</span>
+                </div>
+                <span class="service-row__price">25 €</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — TRABAJOS -->
+    <section class="section section--stone" id="trabajos" aria-labelledby="trabajos-heading">
+      <div class="container">
+        <div class="works__header" data-reveal>
+          <div>
+            <span class="eyebrow">03 — Trabajos</span>
+            <h2 class="display-title section-title" id="trabajos-heading">
+              Muestra real del <em>estudio</em>.
+            </h2>
+          </div>
+        </div>
+
+        <div class="works__grid">
+          <figure class="work-plate" data-reveal>
+            <button type="button" class="work-plate__trigger" data-lightbox-src="assets/images/corte4.jpeg"
+              data-lightbox-alt="Taper texturizado con volumen rizado realizado en Criado Barber Studio"
+              data-lightbox-caption="01 — Taper texturizado" aria-label="Ampliar fotografía: Taper texturizado">
+              <img src="assets/images/corte4.jpeg"
+                alt="Taper texturizado con volumen rizado realizado en Criado Barber Studio" width="1160" height="2048"
+                class="work-plate__img work-plate__img--corte4" loading="lazy" decoding="async">
+              <span class="work-plate__zoom-hint" aria-hidden="true">Ver detalle +</span>
+            </button>
+            <figcaption class="work-plate__meta">
+              <span class="work-plate__title">Taper texturizado</span>
+              <span class="work-plate__num">01</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-plate" data-reveal="delay-1">
+            <button type="button" class="work-plate__trigger" data-lightbox-src="assets/images/corte5.jpeg"
+              data-lightbox-alt="Fade con diseño lateral realizado en Criado Barber Studio"
+              data-lightbox-caption="02 — Fade con diseño" aria-label="Ampliar fotografía: Fade con diseño">
+              <img src="assets/images/corte5.jpeg" alt="Fade con diseño lateral realizado en Criado Barber Studio"
+                width="1200" height="2048" class="work-plate__img work-plate__img--corte5" loading="lazy"
+                decoding="async">
+              <span class="work-plate__zoom-hint" aria-hidden="true">Ver detalle +</span>
+            </button>
+            <figcaption class="work-plate__meta">
+              <span class="work-plate__title">Fade con diseño</span>
+              <span class="work-plate__num">02</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-plate" data-reveal>
+            <button type="button" class="work-plate__trigger" data-lightbox-src="assets/images/corte6.jpeg"
+              data-lightbox-alt="Taper fade limpio de perfil realizado en Criado Barber Studio"
+              data-lightbox-caption="03 — Taper fade" aria-label="Ampliar fotografía: Taper fade">
+              <img src="assets/images/corte6.jpeg" alt="Taper fade limpio de perfil realizado en Criado Barber Studio"
+                width="1182" height="2048" class="work-plate__img work-plate__img--corte6" loading="lazy"
+                decoding="async">
+              <span class="work-plate__zoom-hint" aria-hidden="true">Ver detalle +</span>
+            </button>
+            <figcaption class="work-plate__meta">
+              <span class="work-plate__title">Taper fade</span>
+              <span class="work-plate__num">03</span>
+            </figcaption>
+          </figure>
+
+          <figure class="work-plate" data-reveal="delay-1">
+            <button type="button" class="work-plate__trigger" data-lightbox-src="assets/images/corte7.jpeg"
+              data-lightbox-alt="Burst fade con textura superior y trasera realizado en Criado Barber Studio"
+              data-lightbox-caption="04 — Burst fade" aria-label="Ampliar fotografía: Burst fade">
+              <img src="assets/images/corte7.jpeg"
+                alt="Burst fade con textura superior y trasera realizado en Criado Barber Studio" width="1152"
+                height="2048" class="work-plate__img work-plate__img--corte7" loading="lazy" decoding="async">
+              <span class="work-plate__zoom-hint" aria-hidden="true">Ver detalle +</span>
+            </button>
+            <figcaption class="work-plate__meta">
+              <span class="work-plate__title">Burst fade</span>
+              <span class="work-plate__num">04</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="works__cta-band" data-reveal>
+          <div class="works__cta-copy">
+            <span class="works__cta-eyebrow">Instagram oficial</span>
+            <h3 class="works__cta-title">¿Quieres ver más cortes y diseños?</h3>
+            <p class="works__cta-text">
+              Esta galería es solo una muestra del estudio. Descubre trabajos recientes
+              del día a día en el perfil oficial de Criado Barber Studio.
+            </p>
+          </div>
+          <a href="https://www.instagram.com/criadobarber/" target="_blank" rel="noopener noreferrer"
+            class="btn btn--dark-solid">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            Descubre más trabajos en Instagram <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — UBICACIÓN Y CONTACTO -->
+    <section class="section section--dark" id="ubicacion" aria-labelledby="ubicacion-heading">
+      <div class="container">
+        <!-- Bloque destacado de cita previa -->
+        <div class="booking-banner" data-reveal>
+          <div>
+            <span class="eyebrow">04 — Ubicación y contacto</span>
+            <h2 class="display-title booking-banner__title" id="ubicacion-heading">
+              ¿Listo para tu próxima <em>cita</em>?
+            </h2>
+            <p class="lead-text booking-banner__text">
+              Reserva online en pocos segundos o llámanos directamente para concertar tu hora.
+            </p>
+          </div>
+
+          <div class="booking-banner__actions">
+            <a href="https://booksy.com/es-es/145037_criado-barber_barberia_47263_laguna-de-duero" target="_blank"
+              rel="noopener noreferrer" class="btn btn--primary">
+              Pide tu cita <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="tel:+34652017721" class="btn btn--outline" aria-label="Llamar por teléfono a Criado Barber Studio">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              Llamar por teléfono
+            </a>
+          </div>
+        </div>
+
+        <!-- Información práctica: Ubicación, contacto y horarios -->
+        <div class="info-grid">
+          <div data-reveal>
+            <h3 class="info-block__title">Ubicación y contacto</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt class="info-row__label">
+                  <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Dirección
+                </dt>
+                <dd class="info-row__value">
+                  Avenida del Estadio, 17
+                  <span class="info-row__sub">47140 Laguna de Duero, Valladolid</span>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt class="info-row__label">
+                  <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                    </path>
+                  </svg>
+                  Teléfono
+                </dt>
+                <dd class="info-row__value">
+                  <a href="tel:+34652017721" class="text-link info-row__action">
+                    652 017 721
+                  </a>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt class="info-row__label">
+                  <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  Instagram
+                </dt>
+                <dd class="info-row__value">
+                  <a href="https://www.instagram.com/criadobarber/" target="_blank" rel="noopener noreferrer"
+                    class="text-link info-row__action">
+                    @criadobarber <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt class="info-row__label">
+                  <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                  </svg>
+                  Cómo llegar
+                </dt>
+                <dd class="info-row__value">
+                  <a href="https://www.google.com/maps/search/?api=1&query=Avenida+del+Estadio,+17,+47140+Laguna+de+Duero,+Valladolid"
+                    target="_blank" rel="noopener noreferrer" class="text-link info-row__action">
+                    Abrir en Google Maps <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <div data-reveal="delay-1">
+            <h3 class="info-block__title info-block__title--with-icon">
+              <svg class="info-heading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <polyline points="12 7 12 12 15.5 14"></polyline>
+              </svg>
+              Horario de apertura
+            </h3>
+            <dl class="info-list info-list--hours">
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Lunes</dt>
+                <dd class="info-row__value info-row__value--hours">15:00 – 21:00</dd>
+              </div>
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Martes</dt>
+                <dd class="info-row__value info-row__value--hours">10:00 – 14:00 / 16:00 – 21:00</dd>
+              </div>
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Miércoles</dt>
+                <dd class="info-row__value info-row__value--hours">10:00 – 14:00 / 16:00 – 21:00</dd>
+              </div>
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Jueves</dt>
+                <dd class="info-row__value info-row__value--hours">10:00 – 14:00 / 16:00 – 21:00</dd>
+              </div>
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Viernes</dt>
+                <dd class="info-row__value info-row__value--hours">10:00 – 14:00 / 16:00 – 21:00</dd>
+              </div>
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Sábado</dt>
+                <dd class="info-row__value info-row__value--hours">10:00 – 14:30</dd>
+              </div>
+              <div class="info-row info-row--hour">
+                <dt class="info-row__label">Domingo</dt>
+                <dd class="info-row__value info-row__value--muted">Cerrado</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER CON LOGOTIPO OFICIAL
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#inicio" class="footer__brand" aria-label="Volver arriba, Criado Barber Studio">
+          <img src="assets/images/logotipoCriado.jpeg" alt="Logotipo oficial de Criado Barber Studio" width="1024"
+            height="1024" class="footer__logo" loading="lazy" decoding="async">
+        </a>
+
+        <nav class="footer__nav" aria-label="Navegación de pie de página">
+          <a href="#estudio">El Estudio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#trabajos">Trabajos</a>
+          <a href="#ubicacion">Ubicación</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; Criado Barber Studio · Avenida del Estadio, 17 · 47140 Laguna de Duero, Valladolid</p>
+        <nav class="footer__legal" aria-label="Enlaces legales">
+          <a href="aviso-legal.html">Aviso Legal</a>
+          <a href="politica-privacidad.html">Política de Privacidad</a>
+          <a href="politica-cookies.html">Política de Cookies</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       VISOR AMPLIADO DE GALERÍA (LIGHTBOX ACCESIBLE)
+       ====================================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true"
+    aria-label="Vista ampliada de fotografía">
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Cerrar imagen ampliada">
+      Cerrar &times;
+    </button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" class="lightbox__img" id="lightbox-img">
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+      <div class="lightbox__controls" aria-label="Navegación de galería">
+        <button type="button" class="lightbox__nav" id="lightbox-prev" aria-label="Fotografía anterior">
+          &larr; Anterior
+        </button>
+        <span class="lightbox__counter" id="lightbox-counter" aria-live="polite">01 / 04</span>
+        <button type="button" class="lightbox__nav" id="lightbox-next" aria-label="Fotografía siguiente">
+          Siguiente &rarr;
+        </button>
+      </div>
+    </figure>
+  </div>
+
+  <script src="js/main.js?v=20261211e" defer></script>
+</body>
+
+</html>

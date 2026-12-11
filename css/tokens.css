@@ -1,0 +1,94 @@
+/* ==========================================================================
+   Criado Barber Studio — Design Tokens
+   Dirección artística: Atelier Urbano Contemporáneo
+   ========================================================================== */
+
+:root {
+  /* --- Paleta cromática --- */
+  --color-slate-deep: #111214;
+  /* Fondo oscuro principal (pizarra profunda) */
+  --color-slate-abyss: #0b0c0e;
+  /* Footer / contraste máximo */
+  --color-graphite: #1a1c20;
+  /* Superficie secundaria oscura */
+  --color-graphite-elevated: #23262b;
+  /* Hover / foco sutil sobre oscuro */
+
+  /* Tono claro sofisticado: Piedra caliza / travertino arena cálido (evita blanco puro) */
+  --color-stone: #ddd6cb;
+  /* Fondo claro editorial principal */
+  --color-stone-soft: #d1c8ba;
+  /* Superficie secundaria / marcos claros */
+  --color-stone-surface: #e4ded4;
+  /* Realce suave dentro de secciones claras */
+
+  --color-ivory: #eae4da;
+  /* Texto principal sobre oscuro (marfil cálido) */
+  --color-stone-muted: #a39f97;
+  /* Texto secundario sobre oscuro */
+
+  --color-anthracite: #141518;
+  /* Texto principal sobre piedra caliza (AAA) */
+  --color-ink-muted: #4a4741;
+  /* Texto secundario sobre piedra caliza (AA+) */
+
+  --color-brass: #c2a676;
+  /* Acento contenido sobre oscuro (latón champán) */
+  --color-brass-soft: #d4bc91;
+  /* Hover sobre acento */
+  --color-brass-dark: #6e5630;
+  /* Acento accesible sobre piedra caliza (bronce) */
+
+  /* --- Bordes y divisores --- */
+  --border-dark: rgba(234, 228, 218, 0.12);
+  --border-dark-strong: rgba(234, 228, 218, 0.24);
+  --border-light: rgba(20, 21, 24, 0.15);
+  --border-light-strong: rgba(20, 21, 24, 0.3);
+  --border-brass: rgba(194, 166, 118, 0.48);
+
+  /* --- Tipografía --- */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* --- Escala tipográfica fluida (mobile-first) --- */
+  --text-xs: 0.75rem;
+  /* 12px */
+  --text-sm: 0.875rem;
+  /* 14px */
+  --text-base: clamp(0.9375rem, 0.9rem + 0.2vw, 1.03125rem);
+  --text-lg: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-xl: clamp(1.35rem, 1.15rem + 0.9vw, 1.75rem);
+  --text-h2: clamp(2.15rem, 1.55rem + 2.7vw, 3.6rem);
+  --text-h1: clamp(2.65rem, 1.75rem + 4.1vw, 4.85rem);
+
+  /* --- Espaciado y ritmo --- */
+  --space-2xs: 0.375rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1.25rem;
+  --space-md: 2rem;
+  --space-lg: 3.25rem;
+  --space-xl: clamp(4.25rem, 3rem + 5vw, 7.5rem);
+
+  --container-max: 1220px;
+  --container-gutter: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 78px;
+
+  /* --- Radios --- */
+  --radius-sharp: 2px;
+  --radius-sm: 4px;
+  --radius-arch-outer: 999px 999px 6px 6px;
+  --radius-arch-inner: 999px 999px 2px 2px;
+
+  /* --- Movimiento --- */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 200ms;
+  --duration-base: 380ms;
+  --duration-slow: 720ms;
+
+  /* --- Capas --- */
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-lightbox: 80;
+  --z-toast: 90;
+}
